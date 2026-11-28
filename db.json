@@ -1,0 +1,45 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Basmati Rice",
+      "price": 450,
+      "stock": 20
+    },
+    {
+      "id": "2",
+      "name": "Milk",
+      "price": 60,
+      "stock": 30
+    },
+    {
+      "id": "3",
+      "name": "Eggs",
+      "price": 90,
+      "stock": 50
+    },
+    {
+      "id": "4",
+      "name": "Bread",
+      "price": 50,
+      "stock": 15
+    }
+  ],
+  "cart": [
+    {
+      "productId": "1",
+      "name": "Basmati Rice",
+      "price": 450,
+      "quantity": 1,
+      "id": "VpWeCMYDplE"
+    },
+    {
+      "productId": "2",
+      "name": "Milk",
+      "price": 60,
+      "quantity": 1,
+      "id": "xr15KrjCyPo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
